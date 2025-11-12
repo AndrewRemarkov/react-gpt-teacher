@@ -1,0 +1,33 @@
+.usercard {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+
+  .name {
+    margin-bottom: 10px;
+  }
+
+  .details {
+    margin: 5px 0;
+  }
+
+  .status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+
+  .online {
+    background-color: #4caf50;
+    color: white;
+  }
+
+  .offline {
+    background-color: #f44336;
+    color: white;
+  }
+}
